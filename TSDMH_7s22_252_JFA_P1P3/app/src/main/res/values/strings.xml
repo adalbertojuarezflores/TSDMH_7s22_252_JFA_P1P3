@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TSDMH_7s22_252_AEFC_P1P3</string>
+    <string name="p1t1">Menu de Operaciones Matematicas</string>
+    <string name="p1btn1">Sumar</string>
+    <string name="p1btn2">Resta</string>
+    <string name="p1btn3">Division</string>
+    <string name="p1btn4">Multiplicacion</string>
+    <string name="psumat1">Operacion de suma</string>
+    <string name="prestat1">Operacion de resta</string>
+    <string name="pdivt1">Operacion de division</string>
+    <string name="pmult1">Operacion de multiplicacion</string>
+
+</resources>
